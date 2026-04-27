@@ -608,11 +608,21 @@
       <footer style="text-align:center; padding:20px;">
   Pravin Mishra Portfolio v1.0 — Deployed on 27 Apr 2026 — By Nizarul Islam Prince
 </footer>
+<footer>
+  <p>Deployed on: <span id="deployDate"></span></p>
+</footer>
 
     </div>
   </footer>
 
+<script>
+  function formatDate(date) {
+    const options = { day: '2-digit', month: 'short', year: 'numeric' };
+    return date.toLocaleDateString('en-GB', options);
+  }
 
+  document.getElementById("deployDate").textContent = formatDate(new Date());
+</script>
 
 </body>
 
