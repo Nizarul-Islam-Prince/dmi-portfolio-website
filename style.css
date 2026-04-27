@@ -1143,3 +1143,30 @@ section {
     text-align: center;
   }
 }
+
+
+footer {
+  padding: 20px 10px;
+  text-align: center;
+  font-size: 14px;
+  background-color: #111;
+  color: #f1f1f1;
+}
+
+footer p {
+  margin: 5px 0;
+  line-height: 1.6;
+}
+
+footer span {
+  color: #4da3ff;
+  font-weight: 500;
+}
+
+
+@media (max-width: 768px) {
+  footer {
+    font-size: 12px;
+    padding: 15px 8px;
+  }
+}

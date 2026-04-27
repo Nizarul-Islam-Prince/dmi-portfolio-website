@@ -36,7 +36,39 @@ Original:
 Add this line (example):
 
 ```html
-<p><strong>Deployed by:</strong> DMI Cohort 2 | Rahul Sharma | Group 4 | Week 1 | 16-01-2026</p>
+<p><strong>Deployed by:</strong> DMI Cohort 2 | Nizarul Islam Prince |  | Week 3 | 27-04-2026</p>
 ```
 
 ✅ This proof must be visible in your browser screenshot submission.
+
+Add a section like this:
+
+📅 Footer Deploy Date
+
+The footer dynamically displays the deployment date using JavaScript.
+
+✔️ Requirement
+Show current deployment date automatically in footer
+⚙️ How it works
+
+The date is generated using JavaScript Date() and formatted using toLocaleDateString().
+
+💻 Code Snippet
+
+Footer HTML
+
+<footer>
+  <p>Deployed on: <span id="deployDate"></span></p>
+</footer>
+
+JavaScript
+
+function formatDate(date) {
+  const options = { day: '2-digit', month: 'short', year: 'numeric' };
+  return date.toLocaleDateString('en-GB', options);
+}
+
+document.getElementById("deployDate").textContent =
+  formatDate(new Date());
+📝 Note
+Date is automatically generated during page load.
